@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Nepal | Contact Us</title>
+    <link rel="stylesheet" href="../CSS/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav>
+        <div class="logo"> <img src="../IMAGE/Logo/logo.png" alt=""></div>
+        <ul>
+            <li>
+                <a href="../index.html">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="../HTML/History.html">
+                    History
+                </a>
+            </li>
+
+            <li>
+                <a href="../HTML/Culture.html">
+                    Culture & Tradition
+                </a>
+            </li>
+
+            <li>
+                <a href="../HTML/Pride.html">
+                     Pride
+                </a>
+            </li>
+
+            <li>
+                <a href="../HTML/about.html">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="../HTML/contact.html">
+                    Contact
+                </a>
+            </li>
+
+            <li>
+                <a href="../HTML/signup-login.html">
+                    LogIn
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+        <!--To give space-->
+    <div class="space"></div>
+    
+
+    <section class="main">
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you!</p>
+    </section>
+
+    <section class="contact-form">
+        <h2>Get In Touch</h2>
+        <form>
+            <label>Full Name:</label>
+            <input type="text" id="username">
+            <span id="user-error"></span>
+
+            <label>Email Address:</label>
+            <input type="email" id="email">
+            <span id="email-error"></span>
+
+            <label for="message">Message:</label>
+            <textarea name="message" rows="10" id="message"></textarea>
+            <span id="msg-error"></span>
+
+            <button onclick="sendButton(event)">Send Message</button>
+            <span id="success-msg"></span>
+        </form>
+    </section>
+
+    <section class="contact-info">
+        <h2>Contact Information</h2>
+        <ul>
+            <li><i class="fa-solid fa-location-dot"></i> Lalitpur, Nepal</li>
+            <li><i class="fa-solid fa-phone"></i> +977-1-5527843</li>
+            <li><i class="fa-solid fa-mobile-screen"></i> +977-9807654321</li>
+            <li><i class="fa-solid fa-mobile-screen"></i> +977-9765432109</li>
+            <li><i class="fa-solid fa-envelope"></i> explorenepalofficial@gmail.com</li>
+        </ul>
+    </section>
+
+     <!-- Footer Section -->
+    <footer>
+
+        <!-- Top container of footer -->
+        <section class="container">
+
+            <!-- Section to visit different pages -->
+            <div class="pages">
+                <h2>
+                    <span class="expl">
+                        Expl</span>ore Nepal
+                </h2>
+                <ul>
+                    <li>
+                        <a href="../index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="..//HTML/History.html">
+                            History
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="..//HTML/Culture.html">
+                            Culture & Tradition
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="../HTML/Pride.html">
+                            Pride
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="../HTML/about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="../HTML/contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="../HTML/signup-login.html">
+                            LogIn
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Contact us section -->
+            <div class="ContactUs">
+                <h2>
+                    <span class="cont">
+                        Cont</span>act Us
+                </h2>
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i> Lalitpur, Nepal
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-phone"></i> +977-1-5527843
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-mobile-screen"></i> +977-9807654321
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-mobile-screen"></i> +977-9765432109
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-envelope"></i> explorenepalofficial@gmail.com
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <!-- Follow us section -->
+            <div class="Follow">
+                <h2>
+                    <span class="follo">
+                        Follo</span>w Us
+                </h2>
+
+                <ul>
+                    <li> <a href="https://www.youtube.com/" id="yt"><i class="fa-brands fa-youtube"></i></a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.facebook.com/" id="fb">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.instagram.com/" id="ig">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://web.telegram.org/a/" id="tg">
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+                    </li>
+                </ul>
+
+
+                <!-- Form to subscribe -->
+                <form action="" >
+                    <h4>Subscribe to get Updates <i class="fa-solid fa-arrow-down"></i></h4>
+                    <input type="email" placeholder="Enter your Email ID " id="Email">
+                    <button onclick="subButton()" type="reset">Subscribe</button>
+                    <p id="alert"></p>
+                </form>
+            </div>
+
+        </section>
+
+        <!-- Bottom container of footer -->
+        <Section class="bottom">
+            <p>
+                &copy; 2025 Explore Nepal. All rights reserved. <br>
+                Designed with <i class="fa-solid fa-heart"></i> for Nepal. <br>
+                Designed to promote the rich history, cultures traditions & pride of Nepal.
+            </p>
+
+        </Section>
+    </footer>
+
+        <!-- Scroll button -->
+     <button onclick="scrollToTop()" id="scrollBtn">Scroll to top</button>
+
+    <!-- JS Files -->
+    <script src="../JS/auth.js"></script>
+    <script src="../JS/email-button.js"></script>
+    <script src="../JS/send-message.js"></script>
+    <script src="../JS/windows-scroll.js"></script>
+</body>
+</html>
